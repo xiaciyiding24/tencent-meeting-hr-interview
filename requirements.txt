@@ -1,0 +1,23 @@
+# tencent-meeting-hr-interview 依赖清单
+#
+# 核心必装（缺则影响 Word 报告与 Excel 对比表）：
+#   python-docx  -> scripts/report_docx.py, scripts/export_reports.py 生成 Word 报告
+#   openpyxl     -> scripts/export_reports.py 导出 Excel, scripts/candidate_compare.py 导出对比表
+#
+# 可选安装（缺则仅对应格式导出跳过，不阻塞任何阶段）：
+#   reportlab    -> scripts/export_reports.py 导出 PDF
+#   python-pptx  -> scripts/export_reports.py 导出 PPT
+#
+# 说明：.ics 日历邀请由纯标准库生成，腾讯会议 REST API 用标准库 urllib 调用，
+#       因此无需 icalendar 与 requests。
+#
+# 安装：
+#   pip install -r requirements.txt
+#   pip install python-docx openpyxl reportlab python-pptx   # 等价（含可选）
+
+python-docx>=1.1.0
+openpyxl>=3.1.0
+
+# 可选依赖（多格式导出）
+reportlab>=4.0.0
+python-pptx>=0.6.23

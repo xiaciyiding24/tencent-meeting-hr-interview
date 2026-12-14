@@ -1,0 +1,68 @@
+# tencent-meeting-hr-interview — 上传/打包排除规则（原 .gitignore 重命名）
+# 避免被上传系统当隐藏文件拦截
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# 虚拟环境
+venv/
+.venv/
+env/
+
+# 测试/构建产物
+.pytest_cache/
+.cache/
+.coverage
+htmlcov/
+
+# Claude Code 本地配置
+.claude/
+
+# 运行时数据
+interviews/         # 候选人面试数据（含敏感信息）
+comparisons/        # 多候选人对比产出（含姓名与评分）
+exports/            # 导出的报告
+question-bank.json  # 面试题库（含公司面试题，敏感资产）
+*.ics.bak
+
+# 环境/密钥
+.env
+.env.*
+*.local
+config/secrets.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 临时文件
+*.log
+*.tmp
+*.bak
+
+# Office 二进制文件
+*.docx
+*.doc
+*.pdf
+*.pptx
+*.xlsx
+*.xls
+
+# 数据库
+*.db
+*.sqlite
+*.sqlite3
