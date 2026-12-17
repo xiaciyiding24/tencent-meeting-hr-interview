@@ -4,9 +4,9 @@
 
 ![封面：腾讯会议 HR 面试 — 七阶段招聘面试流程](assets/cover.png)
 
-> **中文** | 腾讯会议 HR 面试：把简历与 JD 匹配、面试日历、通知与腾讯会议预定、按岗位出题、多面试官独立打分与分歧检测、加权评分报告到结果通知，串成一条按需触发的七阶段流程。状态落在本地，缺凭证自动降级，并支持多候选人横向对比。
+> **中文** · 腾讯会议 HR 面试：简历筛选 → 约面 → 会议预约 → 岗位命题 → 多面试官评分 → 加权报告 → 结果通知，七阶段全流程
 >
-> **English** | Tencent Meeting HR Interview turns a hire into one seven-stage workflow: JD matching, interview scheduling, notices and Tencent Meeting booking, role-based questions, independent multi-interviewer scoring with disagreement detection, weighted reports and outcome notices — plus candidate comparison. Local state; optional integrations fall back gracefully.
+> **English** · Tencent Meeting HR interviews in seven stages: resume screening, scheduling, auto-booking, role-specific questions, multi-interviewer scoring, weighted reports, notifications
 
 **中文** · [⚡ 30 秒上手](#quickstart) · [English ↓](#english) · [完整说明 ↓](#docs) · [下载 ZIP](https://github.com/xiaciyiding24/tencent-meeting-hr-interview/releases/latest/download/tencent-meeting-hr-interview.zip)
 
