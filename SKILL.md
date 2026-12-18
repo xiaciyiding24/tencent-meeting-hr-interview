@@ -51,6 +51,9 @@ examples_en:
   - "Start scoring the interview with two interviewers"
   - "Produce the interview report for HR and export it as PDF and Excel"
   - "Compare these candidates and rank them"
+license: MIT
+author: "Skill of Me"
+allowed-tools: Bash, Read, Write, Edit, Glob, Grep, WebFetch
 ---
 
 # 腾讯会议辅助 HR 面试全流程
