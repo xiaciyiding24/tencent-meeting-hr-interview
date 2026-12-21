@@ -8,6 +8,8 @@
 >
 > **English** · Tencent Meeting HR interviews in seven stages: resume screening, scheduling, auto-booking, role-specific questions, multi-interviewer scoring, weighted reports, notifications
 
+**Start here / 从这里开始** · [⚡ Quickstart / 30 秒上手](#quickstart) · [English](#english) · [Download ZIP / 下载](https://github.com/xiaciyiding24/tencent-meeting-hr-interview/releases/latest/download/tencent-meeting-hr-interview.zip) · [All 29 Skills / 全部合集](https://github.com/xiaciyiding24/xiaciyiding24)
+
 **中文** · [⚡ 30 秒上手](#quickstart) · [English ↓](#english) · [完整说明 ↓](#docs) · [下载 ZIP](https://github.com/xiaciyiding24/tencent-meeting-hr-interview/releases/latest/download/tencent-meeting-hr-interview.zip)
 
 <a id="quickstart"></a>
@@ -263,6 +265,13 @@ Interview state is written under `./interviews/<interview-id>/` as JSON, Markdow
 - Rubric weights, thresholds and veto rules are the shipped defaults. Check them against your own hiring policy before using them in a live process; this README describes the skill, not legal or compliance advice.
 
 ---
+
+
+
+## 使用边界 / Usage boundaries
+
+- **中文**：请先阅读 `SKILL.md` 与仓库内的 `references/`；核验输入、来源、假设与输出，再用于实际决策。涉及外部发送、提交、付款、投资或隐私数据时，最终操作由用户确认。
+- **English**: Read `SKILL.md` and the repository references first. Verify inputs, sources, assumptions and outputs before acting. For external messages, submissions, payments, investments or private data, the user should make the final decision.
 
 ## License / 许可
 
