@@ -30,6 +30,9 @@
 **手动安装**：下载仓库或 Release ZIP 后，在仓库根目录执行（示例输入为 `resume.txt`、`jd.txt`）：
 
 ```bash
+# 一条命令安装（推荐，自动识别 SKILL.md）/ one-command install via skills CLI
+npx skills@latest add xiaciyiding24/tencent-meeting-hr-interview
+# 或者 / or clone the repo
 git clone https://github.com/xiaciyiding24/tencent-meeting-hr-interview.git
 cd tencent-meeting-hr-interview
 python -m pip install -r requirements.txt
