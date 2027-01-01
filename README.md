@@ -8,7 +8,7 @@
 >
 > **English** · Tencent Meeting HR interviews in seven stages: resume screening, scheduling, auto-booking, role-specific questions, multi-interviewer scoring, weighted reports, notifications
 
-**Start here / 从这里开始** · [⚡ Quickstart / 30 秒上手](#quickstart) · [English](#english) · [Download ZIP / 下载](https://github.com/xiaciyiding24/tencent-meeting-hr-interview/releases/latest/download/tencent-meeting-hr-interview.zip) · [All 29 Skills / 全部合集](https://github.com/xiaciyiding24/xiaciyiding24)
+**Start here / 从这里开始** · [⚡ Quickstart / 30 秒上手](#quickstart) · [English](#english) · [Download ZIP / 下载](https://github.com/xiaciyiding24/tencent-meeting-hr-interview/releases/latest/download/tencent-meeting-hr-interview.zip) · [All 30 Skills / 全部合集](https://github.com/xiaciyiding24/xiaciyiding24)
 
 **中文** · [⚡ 30 秒上手](#quickstart) · [English ↓](#english) · [完整说明 ↓](#docs) · [下载 ZIP](https://github.com/xiaciyiding24/tencent-meeting-hr-interview/releases/latest/download/tencent-meeting-hr-interview.zip)
 
@@ -23,7 +23,7 @@
 
 > Install this skill: https://github.com/xiaciyiding24/tencent-meeting-hr-interview . Read SKILL.md, install its dependencies, and run `scripts/interview_state.py detect` to check the environment. Then use `scripts/resume_matcher.py` to screen a Java backend resume against the JD and show me the four-dimension scores, the A–D grade and the interview recommendation.
 
-[![Download ZIP](https://img.shields.io/badge/Download_ZIP-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/xiaciyiding24/tencent-meeting-hr-interview/releases/latest/download/tencent-meeting-hr-interview.zip) [![All_29_Skills](https://img.shields.io/badge/All_29_Skills-0969da?style=for-the-badge&logo=github&logoColor=white)](https://github.com/xiaciyiding24/xiaciyiding24)
+[![Download ZIP](https://img.shields.io/badge/Download_ZIP-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/xiaciyiding24/tencent-meeting-hr-interview/releases/latest/download/tencent-meeting-hr-interview.zip) [![All_30_Skills](https://img.shields.io/badge/All_30_Skills-0969da?style=for-the-badge&logo=github&logoColor=white)](https://github.com/xiaciyiding24/xiaciyiding24)
 
 ⭐ [喜欢就点个 Star / Star this repo](https://github.com/xiaciyiding24/tencent-meeting-hr-interview/stargazers) — 你的 Star 会帮助更多人发现这个 Skill。/ Your star helps more people discover it.
 
